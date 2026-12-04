@@ -1,0 +1,46 @@
+<launch>
+  <!-- Same parameters as upstream launch/rotors_sim.launch + advanced_param.xml,
+       except occ_map/use_global_map=true (map filled directly by the harness, no depth camera). -->
+  <node pkg="kinojgm_demo" type="kinojgm_demo_node" name="kinojgm_demo" output="screen" required="true">
+    <param name="occ_map/map_size_x" value="40.0"/>
+    <param name="occ_map/map_size_y" value="40.0"/>
+    <param name="occ_map/map_size_z" value="4.0"/>
+    <param name="occ_map/origin_x" value="-20.0"/>
+    <param name="occ_map/origin_y" value="-20.0"/>
+    <param name="occ_map/origin_z" value="-1.0"/>
+    <param name="occ_map/local_radius_x" value="6.0"/>
+    <param name="occ_map/local_radius_y" value="6.0"/>
+    <param name="occ_map/local_radius_z" value="3.0"/>
+    <param name="occ_map/resolution" value="0.1"/>
+    <param name="occ_map/use_global_map" value="true"/>
+    <param name="occ_map/prob_hit_log" value="1.2"/>
+    <param name="occ_map/prob_miss_log" value="-0.50"/>
+    <param name="occ_map/clamp_min_log" value="-1.0"/>
+    <param name="occ_map/clamp_max_log" value="2.0"/>
+    <param name="occ_map/min_occupancy_log" value="1.70"/>
+    <param name="occ_map/skip_pixel" value="2"/>
+    <param name="occ_map/cx" value="320.5"/>
+    <param name="occ_map/cy" value="240.5"/>
+    <param name="occ_map/fx" value="205.46963709898583"/>
+    <param name="occ_map/fy" value="205.46963709898583"/>
+
+    <param name="search/max_tau" value="0.5"/>
+    <param name="search/init_max_tau" value="0.5"/>
+    <param name="search/max_vel" value="2.0"/>
+    <param name="search/max_acc" value="3.0"/>
+    <param name="search/w_time" value="10.0"/>
+    <param name="search/horizon" value="7.5"/>
+    <param name="search/lambda_heu" value="5.0"/>
+    <param name="search/resolution_astar" value="0.1"/>
+    <param name="search/time_resolution" value="0.8"/>
+    <param name="search/margin" value="0.2"/>
+    <param name="search/allocate_num" value="100000"/>
+    <param name="search/check_num" value="15"/>
+
+    <param name="nmpc/mass" value="0.745319"/>
+    <param name="nmpc/ego_r" value="0.27"/>
+    <param name="nmpc/ego_h" value="0.0425"/>
+    <param name="nmpc/g_acc" value="9.81"/>
+    <param name="nmpc/drag_coefficient" value="0.33"/>
+  </node>
+</launch>
