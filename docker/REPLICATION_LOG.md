@@ -130,7 +130,8 @@ reads `kino/`, so the code defaults are used.
 
 ## How to reproduce
 ```
-cd /data/ecervera/OSRR/ICRA/2022/repos/Alex-yanranwang__Imperial-KinoJGM
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/Alex-yanranwang__Imperial-KinoJGM.git
+cd Alex-yanranwang__Imperial-KinoJGM
 docker build --progress=plain -t osrr/alex-yanranwang__imperial-kinojgm:demo .
 docker run --rm --name osrr_kinojgm -e ROS_MASTER_URI=http://localhost:11369 osrr/alex-yanranwang__imperial-kinojgm:demo
 ```
