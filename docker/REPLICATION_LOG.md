@@ -4,13 +4,13 @@ year: 2022
 repo: Alex-yanranwang__Imperial-KinoJGM
 url: https://github.com/Alex-yanranwang/Imperial-KinoJGM
 commit: 7009aa3
-paper: KinoJGM: A framework for efficient and accurate quadrotor trajectory generation and tracking in dynamic environments
+paper: "KinoJGM: A framework for efficient and accurate quadrotor trajectory generation and tracking in dynamic environments"
 languages: C++
 ros: ROS 1 Melodic
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, docker/demo/run_demo.sh, docker/demo/entrypoint.sh, docker/kinojgm_demo/ (harness node + launch), docker/quadrotor_msgs/ (stub msg package)
 base_image: osrf/ros:melodic-desktop-full-bionic
-gpu_required: no
+gpu_required: "no"
 data: synthetic
 demo: upstream OccMap + KINOSolver kinodynamic A* route generation on 3 synthetic obstacle scenes (wall, pillars, gap) with route checks; plus upstream resilient_planner_node FSM smoke test with fake odometry + goal
 run_command: docker build --progress=plain -t osrr/alex-yanranwang__imperial-kinojgm:demo . && docker run --rm --name osrr_kinojgm -e ROS_MASTER_URI=http://localhost:11369 osrr/alex-yanranwang__imperial-kinojgm:demo
@@ -20,7 +20,7 @@ fixes: catkin_simple cloned (pinned); stub quadrotor_msgs package (listed dep, u
 image_size: 2.94 GB
 build_minutes: 2
 work_minutes: 35
-date: 2026-12-04
+date: "2026-12-04"
 ---
 
 ## Summary
